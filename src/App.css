@@ -1,38 +1,118 @@
-.App {
+.btn-1 {
+  background-color: #fff;
+  color: blue;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+header ul li a:hover {
+  text-decoration: underline;
+}
+
+h5 {
+  font-weight: 300;
+}
+.text-container {
+  display: flex;
   text-align: center;
+  justify-content: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.text-container-card {
+  width: 35%;
+}
+.text-container .h1 {
+  font-size: 56px;
+  font-weight: 100;
+}
+.text-container p {
+  font-weight: 100;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.cards .cardlar {
+  width: 250px;
+  height: 300px;
+}
+
+.cards .cardlar .btn-1 {
+  background-color: white;
+  color: blue;
+}
+
+.bs {
+  width: 24px;
+}
+
+footer {
+  padding: 0 25%;
+  margin-top: 50px;
+  width: 100%;
+  /* display: flex;
+  justify-content: center; */
+}
+.ul-container .row {
+  padding-top: 50px;
+  width: 100%;
+  border-top: 0.5px solid rgb(216, 216, 216);
+  /* display: flex;
+  justify-content: center;*/
+  /* gap: 100px; */
+}
+
+.footer-ul h5 {
+  font-weight: 500;
+}
+
+.footer-ul li {
+  color: rgb(134, 134, 134);
+}
+
+.bs-span {
+  font-size: 12px;
+  color: rgb(134, 134, 134);
+}
+
+.span-container span {
+  background: black;
+  width: 30px;
+  height: 3px;
+  display: block;
+  margin-top: 5px;
+}
+
+@media (max-width: 850px) {
+  footer {
+    padding: 0 10%;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+@media(min-width:680px){
+  .span-container{
+    display: none;
+  }
+}
+@media (max-width: 680px) {
+  .header-ul {
+    display: none;
+  }
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+.dark-mode header {
+  background: rgb(134, 134, 134);
+}
+
+.dark-mode .card.text-center {
+  background: rgb(134, 134, 134);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.dark-mode .card.text-center .btn-1 {
+  background: rgb(206, 205, 205);
 }
